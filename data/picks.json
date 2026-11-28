@@ -571,8 +571,8 @@
   "valor": 8.5,
   "stake": 0.5,
   "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "resultado": "perdida",
+  "marcador": "0-0 / 2-0",
   "inicio": "2026-11-28T14:30:00Z",
   "legs": [
    {
@@ -583,7 +583,8 @@
     "seleccion": "Gana Bayern de Múnich",
     "cuota": 1.29,
     "inicio": "2026-11-28T14:30:00.000Z",
-    "resultado": "pendiente"
+    "resultado": "perdida",
+    "marcador": "0-0"
    },
    {
     "fx": "id1000003472036324",
@@ -593,7 +594,8 @@
     "seleccion": "Gana PSG",
     "cuota": 1.25,
     "inicio": "2026-11-28T19:45:00.000Z",
-    "resultado": "pendiente"
+    "resultado": "ganada",
+    "marcador": "2-0"
    },
    {
     "fx": "id1000000872478730",
@@ -628,9 +630,9 @@
   "valor": 6.2,
   "stake": 0.5,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 3.71,
+  "resultado": "perdida",
+  "marcador": "8-1",
   "inicio": "2026-11-28T14:30:00Z",
   "fx": "id1000003572513344",
   "mid": "101",
@@ -639,6 +641,7 @@
    "Los dos llegan con 4 empates en sus últimos 10 partidos de liga: Paderborn, 4 empates, 2 victorias y 4 derrotas; Schalke, 4 empates, 1 victoria y 5 derrotas.",
    "Partido de pocos goles: el Schalke solo ha marcado 5 goles en 10 jornadas (en 7 se quedó sin marcar) y en 6 de sus 10 partidos hubo menos de 3 goles; el Paderborn ha marcado 8.",
    "Nuestro estudio da al empate un 31 %, por encima del 28 % del mercado: dos equipos de la zona media-baja con poca pegada."
-  ]
+  ],
+  "clv": 3.5
  }
 ]
