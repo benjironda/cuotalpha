@@ -643,5 +643,34 @@
    "Nuestro estudio da al empate un 31 %, por encima del 28 % del mercado: dos equipos de la zona media-baja con poca pegada."
   ],
   "clv": 3.5
+ },
+ {
+  "n": 22,
+  "publicado": "2026-11-29T10:59:54Z",
+  "telegram": "https://t.me/CuotAlpha/147",
+  "categoria": "Valor",
+  "destacado": false,
+  "liga": "Premier League",
+  "partido": "Sunderland – Tottenham Hotspur",
+  "seleccion": "Empate",
+  "casa": "1xBet",
+  "cuota": 3.73,
+  "cuota_min": 3.65,
+  "justa": 3.57,
+  "valor": 4.5,
+  "stake": 0.5,
+  "modelo": "acuerdo",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-11-29T14:05:00Z",
+  "fx": "id1000001772221430",
+  "mid": "101",
+  "oid": "102",
+  "argumento": [
+   "Partido de pocos goles: en sus últimos 10 partidos de liga, 8 del Sunderland y 8 del Tottenham acabaron con menos de 2,5 goles; el Sunderland ha marcado 7 goles en esos 10 y el Tottenham ha encajado 8",
+   "Igualdad: el Sunderland suma 1,4 puntos por partido en casa (últimos 8) y el Tottenham 1,4 fuera; la temporada pasada, 1-1 en Londres y 1-0 en Sunderland",
+   "Bajas: Sunderland sin Xhaka, Brobbey, Diarra ni Ballard; Tottenham sin Tel. El precio del empate en la casa de referencia apenas se ha movido desde el viernes"
+  ]
  }
 ]
