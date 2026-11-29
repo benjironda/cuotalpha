@@ -485,9 +485,9 @@
   "valor": 3.7,
   "stake": 1.0,
   "modelo": "neutro",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 1.93,
+  "resultado": "ganada",
+  "marcador": "0-0",
   "inicio": "2026-11-29T15:15:00Z",
   "fx": "id1000005472477642",
   "mid": "1010",
@@ -495,7 +495,8 @@
   "argumento": [
    "10 de los 14 partidos del Mallorca en LaLiga Hypermotion han acabado con menos de 2,5 goles.",
    "El Castellón solo ha encajado 5 goles en 14 jornadas, con 9 porterías a cero."
-  ]
+  ],
+  "clv": 10.1
  },
  {
   "n": 18,
@@ -542,9 +543,9 @@
   "valor": 4.5,
   "stake": 0.5,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 3.59,
+  "resultado": "perdida",
+  "marcador": "3-0",
   "inicio": "2026-11-29T19:45:00Z",
   "fx": "id1000002371945428",
   "mid": "101",
@@ -553,7 +554,8 @@
    "El Como solo ha encajado 1 gol en sus 5 partidos de liga en casa (4 porterías a cero) y empató 0-0 con la Roma, el único grande que ha pasado por su campo.",
    "La Juventus ha ganado 2 de sus 6 salidas en la Serie A (2 empates y 2 derrotas).",
    "Bajas en la Juventus: Locatelli y Khéphren Thuram."
-  ]
+  ],
+  "clv": 7.3
  },
  {
   "n": 20,
@@ -660,9 +662,9 @@
   "valor": 4.5,
   "stake": 0.5,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 3.62,
+  "resultado": "perdida",
+  "marcador": "0-2",
   "inicio": "2026-11-29T14:05:00Z",
   "fx": "id1000001772221430",
   "mid": "101",
@@ -671,6 +673,7 @@
    "Partido de pocos goles: en sus últimos 10 partidos de liga, 8 del Sunderland y 8 del Tottenham acabaron con menos de 2,5 goles; el Sunderland ha marcado 7 goles en esos 10 y el Tottenham ha encajado 8",
    "Igualdad: el Sunderland suma 1,4 puntos por partido en casa (últimos 8) y el Tottenham 1,4 fuera; la temporada pasada, 1-1 en Londres y 1-0 en Sunderland",
    "Bajas: Sunderland sin Xhaka, Brobbey, Diarra ni Ballard; Tottenham sin Tel. El precio del empate en la casa de referencia apenas se ha movido desde el viernes"
-  ]
+  ],
+  "clv": 3.0
  }
 ]
