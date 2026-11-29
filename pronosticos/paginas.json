@@ -1156,7 +1156,10 @@
 "tid": 35,
 "home": "SC Paderborn 07",
 "away": "Schalke 04",
-"v2": true
+"v2": true,
+"marcador": "8-1",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "leeds-coventry-2026-11-28",
