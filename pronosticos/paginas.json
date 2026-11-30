@@ -1523,7 +1523,10 @@
 "tid": 17,
 "home": "Sunderland",
 "away": "Tottenham Hotspur",
-"v2": true
+"v2": true,
+"marcador": "0-2",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "friburgo-rb-leipzig-2026-11-29",
@@ -1549,7 +1552,10 @@
 "tid": 54,
 "home": "Mallorca",
 "away": "Castellon",
-"v2": true
+"v2": true,
+"marcador": "0-0",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "deportivo-barcelona-2026-11-29",
@@ -1666,7 +1672,10 @@
 "tid": 23,
 "home": "Como",
 "away": "Juventus",
-"v2": true
+"v2": true,
+"marcador": "3-0",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "olympique-de-lyon-monaco-2026-11-29",
