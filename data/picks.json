@@ -514,9 +514,9 @@
   "valor": 3.1,
   "stake": 1.0,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 1.8,
+  "resultado": "ganada",
+  "marcador": "1-2",
   "inicio": "2026-11-30T17:30:00Z",
   "fx": "id1000002371945434",
   "mid": "101",
@@ -525,7 +525,8 @@
    "El Lecce ha perdido 4 de sus 5 partidos en casa y lleva 12 goles a favor y 25 en contra en 12 jornadas.",
    "El Atalanta ganó sus dos últimas visitas a Lecce: 0-4 (2024-25) y 0-3 (2025-26).",
    "Baja en el Atalanta: Hien; duda, Carnesecchi."
-  ]
+  ],
+  "clv": 8.6
  },
  {
   "n": 19,
