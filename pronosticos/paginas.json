@@ -1727,7 +1727,10 @@
 "tid": 23,
 "home": "Lecce",
 "away": "Atalanta",
-"v2": true
+"v2": true,
+"marcador": "1-2",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "real-oviedo-celta-fortuna-2026-11-30",
@@ -1766,6 +1769,19 @@
 "tid": 8,
 "home": "Espanyol Barcelona",
 "away": "Getafe",
+"v2": true
+},
+{
+"slug": "coventry-ipswich-2026-12-01",
+"lg": "Premier League",
+"H": "Coventry",
+"A": "Ipswich",
+"start": "2026-12-01T20:00:00+00:00",
+"fecha": "martes 1 de diciembre de 2026, 21:00",
+"fx": "id1000001772221444",
+"tid": 17,
+"home": "Coventry City",
+"away": "Ipswich Town",
 "v2": true
 }
 ]
