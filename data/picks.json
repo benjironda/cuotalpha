@@ -693,9 +693,9 @@
   "valor": 8.1,
   "stake": 1.5,
   "modelo": "tarjetas",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 1.46,
+  "resultado": "ganada",
+  "marcador": "2-1",
   "inicio": "2026-12-02T19:30:00Z",
   "fx": "id1000001772221442",
   "mid": "10926",
@@ -704,7 +704,8 @@
    "Los partidos del Chelsea esta temporada promedian 5,7 tarjetas, más de una por encima de la media de la Premier (4,4); los del Crystal Palace, 3,7",
    "Árbitro: Thomas Kirk, con 4,7 tarjetas por partido esta temporada (10 partidos), por encima de la media de la liga",
    "Palace llega en mala racha (6 derrotas seguidas en liga) y el Chelsea ha perdido 3 de sus últimos 4: partido con necesidad para los dos; nuestro estudio de tarjetas da algo más que el mercado al «más de 3,5»"
-  ]
+  ],
+  "clv": 12.7
  },
  {
   "n": 24,
@@ -751,9 +752,9 @@
   "valor": 18.5,
   "stake": 1.0,
   "modelo": "tarjetas",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.45,
+  "resultado": "perdida",
+  "marcador": "0-4",
   "inicio": "2026-12-02T18:00:00Z",
   "fx": "id1000000872478922",
   "mid": "10932",
@@ -762,6 +763,7 @@
    "Árbitro: José María Sánchez Martínez saca 5,7 tarjetas por partido esta temporada (7 partidos), casi una más que la media de los árbitros de LaLiga",
    "Los partidos del Real Madrid esta temporada promedian 5,2 tarjetas y los de la Real Sociedad 4,9, los dos por encima de la media de la liga (4,8)",
    "Partido con tensión: el Madrid llega a Anoeta tras ganar 8 de sus últimos 10 de liga y la Real ha perdido 3 de sus últimos 4; nuestro estudio de tarjetas da un 45 % al «más de 5» frente al 40 % del mercado"
-  ]
+  ],
+  "clv": 21.1
  }
 ]
