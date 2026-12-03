@@ -1795,7 +1795,10 @@
 "tid": 17,
 "home": "Chelsea",
 "away": "Crystal Palace",
-"v2": true
+"v2": true,
+"marcador": "2-1",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "hull-city-nottingham-forest-2026-12-02",
