@@ -765,5 +765,34 @@
    "Partido con tensión: el Madrid llega a Anoeta tras ganar 8 de sus últimos 10 de liga y la Real ha perdido 3 de sus últimos 4; nuestro estudio de tarjetas da un 45 % al «más de 5» frente al 40 % del mercado"
   ],
   "clv": 21.1
+ },
+ {
+  "n": 26,
+  "publicado": "2026-12-06T10:58:05Z",
+  "telegram": "https://t.me/CuotAlpha/173",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "LaLiga 2",
+  "partido": "Celta Fortuna – Mallorca",
+  "seleccion": "Menos de 2,5 goles",
+  "casa": "1xBet",
+  "cuota": 2.1,
+  "cuota_min": 2.08,
+  "justa": 2.04,
+  "valor": 3.1,
+  "stake": 0.5,
+  "modelo": "neutro",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-06T13:00:00Z",
+  "fx": "id1000005472477654",
+  "mid": "1010",
+  "oid": "1011",
+  "argumento": [
+   "El Mallorca fuera de casa esta temporada: 7 partidos y en los 7 hubo menos de 2,5 goles (4 con la portería a cero; 0,4 goles a favor y 0,6 en contra por partido).",
+   "Por goles esperados (xG), los partidos del Mallorca fuera suman 2,2 y los del Celta Fortuna en casa, 2,6: el cruce da unos 2,4 goles. El Celta Fortuna marca y encaja en casa muy por encima de lo que dicen sus ocasiones.",
+   "Sin bajas importantes confirmadas por dos fuentes en ninguno de los dos equipos."
+  ]
  }
 ]
