@@ -723,9 +723,9 @@
   "valor": 3.3,
   "stake": 0.5,
   "modelo": "neutro",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.11,
+  "resultado": "ganada",
+  "marcador": "2-0",
   "inicio": "2026-12-06T13:00:00Z",
   "fx": "id1000000872478756",
   "mid": "10170",
@@ -734,7 +734,8 @@
    "Osasuna en casa esta temporada: 7 partidos y ninguno con más de 2 goles (Málaga 1-0, Athletic 1-1, Racing 2-0, Rayo 1-1, Espanyol 0-2, Getafe 1-0, Levante 0-0)",
    "Los dos últimos Osasuna – Elche acabaron 1-1 y 0-0; el Elche ha marcado 0,99 goles esperados (xG) por partido en sus últimos 10 de liga",
    "Bajas: ninguna confirmada por dos fuentes en ninguno de los dos equipos (solo dudas)"
-  ]
+  ],
+  "clv": 1.2
  },
  {
   "n": 25,
@@ -782,9 +783,9 @@
   "valor": 3.1,
   "stake": 0.5,
   "modelo": "neutro",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.07,
+  "resultado": "ganada",
+  "marcador": "0-1",
   "inicio": "2026-12-06T13:00:00Z",
   "fx": "id1000005472477654",
   "mid": "1010",
@@ -793,6 +794,7 @@
    "El Mallorca fuera de casa esta temporada: 7 partidos y en los 7 hubo menos de 2,5 goles (4 con la portería a cero; 0,4 goles a favor y 0,6 en contra por partido).",
    "Por goles esperados (xG), los partidos del Mallorca fuera suman 2,2 y los del Celta Fortuna en casa, 2,6: el cruce da unos 2,4 goles. El Celta Fortuna marca y encaja en casa muy por encima de lo que dicen sus ocasiones.",
    "Sin bajas importantes confirmadas por dos fuentes en ninguno de los dos equipos."
-  ]
+  ],
+  "clv": 1.6
  }
 ]
