@@ -2149,7 +2149,10 @@
 "tid": 54,
 "home": "Celta Fortuna",
 "away": "Mallorca",
-"v2": true
+"v2": true,
+"marcador": "0-1",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "newcastle-sunderland-2026-12-06",
