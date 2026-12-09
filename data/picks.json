@@ -796,5 +796,61 @@
    "Sin bajas importantes confirmadas por dos fuentes en ninguno de los dos equipos."
   ],
   "clv": 1.6
+ },
+ {
+  "n": 27,
+  "publicado": "2026-12-09T18:12:51Z",
+  "telegram": "https://t.me/CuotAlpha/180",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "Championship",
+  "partido": "Stoke City – West Bromwich Albion",
+  "seleccion": "West Bromwich Albion 0 (hándicap asiático)",
+  "casa": "bet365",
+  "cuota": 1.975,
+  "cuota_min": 1.93,
+  "justa": 1.89,
+  "valor": 4.6,
+  "stake": 1.0,
+  "modelo": "neutro",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-12T12:30:00Z",
+  "fx": "id1000001872340170",
+  "mid": "1072",
+  "oid": "1073",
+  "argumento": [
+   "Por goles esperados (xG), el West Brom es el 4.º mejor de la Championship esta temporada: 1,83 a favor y 1,26 en contra por partido (+0,56). El Stoke está 15.º: 1,11 a favor y 1,37 en contra (−0,26), así que sus resultados van por encima de sus ocasiones.",
+   "El West Brom encadenó 9 partidos de liga sin perder entre el 17-oct y el 5-dic (6 victorias y 3 empates); fuera de casa suma 1,69 de xG por partido."
+  ]
+ },
+ {
+  "n": 28,
+  "publicado": "2026-12-09T18:12:56Z",
+  "telegram": "https://t.me/CuotAlpha/181",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "Bundesliga",
+  "partido": "Borussia Monchengladbach – Eintracht Frankfurt",
+  "seleccion": "Más de 10 córners (línea asiática)",
+  "casa": "bet365",
+  "cuota": 1.975,
+  "cuota_min": 1.94,
+  "justa": 1.9,
+  "valor": 4.2,
+  "stake": 0.5,
+  "modelo": "corners",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-12T17:30:00Z",
+  "fx": "id1000003572513372",
+  "mid": "10805",
+  "oid": "10805",
+  "argumento": [
+   "Los partidos del Gladbach son de los que más córners dan en la Bundesliga: 11,7 de media (3.º de 18) y en 8 de 12 hubo más de 10.",
+   "Los del Eintracht, 11,0 de media (5.º), con 6,3 córners a favor por partido. La media de la liga es 10,4."
+  ]
  }
 ]
