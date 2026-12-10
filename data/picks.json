@@ -852,5 +852,34 @@
    "Los partidos del Gladbach son de los que más córners dan en la Bundesliga: 11,7 de media (3.º de 18) y en 8 de 12 hubo más de 10.",
    "Los del Eintracht, 11,0 de media (5.º), con 6,3 córners a favor por partido. La media de la liga es 10,4."
   ]
+ },
+ {
+  "n": 29,
+  "publicado": "2026-12-10T11:02:40Z",
+  "telegram": "https://t.me/CuotAlpha/182",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "Europa League",
+  "partido": "Olympique de Marsella – Celta de Vigo",
+  "seleccion": "Gana Olympique de Marsella",
+  "casa": "1xBet",
+  "cuota": 2.36,
+  "cuota_min": 2.36,
+  "justa": 2.3,
+  "valor": 2.4,
+  "stake": 0.5,
+  "modelo": "neutro",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-10T17:45:00Z",
+  "fx": "id1000067974173104",
+  "mid": "101",
+  "oid": "101",
+  "argumento": [
+   "El Olympique de Marsella es 2.º en la Ligue 1 y ha ganado 7 de sus últimos 10 partidos de liga, los 2 últimos sin encajar.",
+   "El Celta es 16.º en LaLiga, ha perdido sus 3 últimos partidos de liga y aún no ha ganado fuera de casa en liga esta temporada (4 empates y 3 derrotas). En la Europa League suma 3 puntos de 15.",
+   "Baja importante en el Celta: Iago Aspas (rotura fibrilar en el bíceps femoral, alrededor de un mes fuera)."
+  ]
  }
 ]
