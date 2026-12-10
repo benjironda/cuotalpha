@@ -869,9 +869,9 @@
   "valor": 2.4,
   "stake": 0.5,
   "modelo": "neutro",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.65,
+  "resultado": "perdida",
+  "marcador": "1-1",
   "inicio": "2026-12-10T17:45:00Z",
   "fx": "id1000067974173104",
   "mid": "101",
@@ -880,6 +880,7 @@
    "El Olympique de Marsella es 2.º en la Ligue 1 y ha ganado 7 de sus últimos 10 partidos de liga, los 2 últimos sin encajar.",
    "El Celta es 16.º en LaLiga, ha perdido sus 3 últimos partidos de liga y aún no ha ganado fuera de casa en liga esta temporada (4 empates y 3 derrotas). En la Europa League suma 3 puntos de 15.",
    "Baja importante en el Celta: Iago Aspas (rotura fibrilar en el bíceps femoral, alrededor de un mes fuera)."
-  ]
+  ],
+  "clv": -10.8
  }
 ]
