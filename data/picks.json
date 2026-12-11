@@ -899,9 +899,9 @@
   "valor": 5.2,
   "stake": 1.0,
   "modelo": "tarjetas",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 1.64,
+  "resultado": "perdida",
+  "marcador": "0-0",
   "inicio": "2026-12-11T20:00:00Z",
   "fx": "id1000000872478772",
   "mid": "10930",
@@ -909,7 +909,8 @@
   "argumento": [
    "El Sevilla ha visto 5 o más tarjetas en 6 de sus 7 partidos de liga fuera de casa esta temporada (6,1 por partido de media).",
    "En casa del Elche se ha llegado a 5 tarjetas en 4 de sus 7 partidos de liga esta temporada."
-  ]
+  ],
+  "clv": 6.8
  },
  {
   "n": 31,
