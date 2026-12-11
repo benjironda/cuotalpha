@@ -882,5 +882,80 @@
    "Baja importante en el Celta: Iago Aspas (rotura fibrilar en el bíceps femoral, alrededor de un mes fuera)."
   ],
   "clv": -10.8
+ },
+ {
+  "n": 30,
+  "publicado": "2026-12-11T09:00:45Z",
+  "telegram": "https://t.me/CuotAlpha/185",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "LaLiga",
+  "partido": "Elche – Sevilla",
+  "seleccion": "Más de 4,5 tarjetas",
+  "casa": "1xBet",
+  "cuota": 1.75,
+  "cuota_min": 1.7,
+  "justa": 1.66,
+  "valor": 5.2,
+  "stake": 1.0,
+  "modelo": "tarjetas",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-11T20:00:00Z",
+  "fx": "id1000000872478772",
+  "mid": "10930",
+  "oid": "10930",
+  "argumento": [
+   "El Sevilla ha visto 5 o más tarjetas en 6 de sus 7 partidos de liga fuera de casa esta temporada (6,1 por partido de media).",
+   "En casa del Elche se ha llegado a 5 tarjetas en 4 de sus 7 partidos de liga esta temporada."
+  ]
+ },
+ {
+  "n": 31,
+  "publicado": "2026-12-11T09:00:48Z",
+  "telegram": "https://t.me/CuotAlpha/186",
+  "categoria": "Combinada",
+  "destacado": false,
+  "liga": "LaLiga + Premier League",
+  "partido": "Sunderland – Nottingham Forest + Real Sociedad – Getafe",
+  "seleccion": "Nottingham Forest 0 (hándicap asiático) @1,61 + Gana Real Sociedad @1,60",
+  "casa": "1xBet",
+  "cuota": 2.58,
+  "cuota_min": null,
+  "justa": 2.49,
+  "valor": 3.5,
+  "stake": 0.5,
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-13T14:00:00Z",
+  "legs": [
+   {
+    "fx": "id1000001772221494",
+    "mid": "1072",
+    "oid": "1073",
+    "partido": "Sunderland – Nottingham Forest",
+    "seleccion": "Nottingham Forest 0 (hándicap asiático)",
+    "cuota": 1.61,
+    "inicio": "2026-12-13T14:00:00.000Z",
+    "resultado": "pendiente"
+   },
+   {
+    "fx": "id1000000872478782",
+    "mid": "101",
+    "oid": "101",
+    "partido": "Real Sociedad – Getafe",
+    "seleccion": "Gana Real Sociedad",
+    "cuota": 1.6,
+    "inicio": "2026-12-13T17:30:00.000Z",
+    "resultado": "pendiente"
+   }
+  ],
+  "argumento": [
+   "El Getafe no ha marcado ningún gol fuera de casa en liga esta temporada (7 partidos: 6 derrotas y 1 empate) y no tendrá a Sebastián Boselli, sancionado.",
+   "El Sunderland ha marcado 2 goles en sus 6 partidos de liga en casa y no tendrá a Daniel Ballard (lesionado) ni a Thomas Meunier (sancionado).",
+   "El Nottingham Forest no ha perdido ninguno de sus 3 últimos partidos de liga (3-2 al Chelsea y empates con Hull y Brighton). Con hándicap 0, si empata se devuelve esa pata."
+  ]
  }
 ]
