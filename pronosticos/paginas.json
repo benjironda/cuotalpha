@@ -2308,7 +2308,10 @@
 "tid": 679,
 "home": "Olympique Marseille",
 "away": "Celta de Vigo",
-"v2": true
+"v2": true,
+"marcador": "1-1",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "anderlecht-hoffenheim-2026-12-10",
@@ -2441,6 +2444,58 @@
 "v2": true
 },
 {
+"slug": "almeria-albacete-2026-12-11",
+"lg": "LaLiga Hypermotion",
+"H": "Almería",
+"A": "Albacete",
+"start": "2026-12-11T19:30:00+00:00",
+"fecha": "viernes 11 de diciembre de 2026, 20:30",
+"fx": "id1000005472477670",
+"tid": 54,
+"home": "Almería",
+"away": "Albacete Balompie",
+"v2": true
+},
+{
+"slug": "hamburgo-schalke-04-2026-12-11",
+"lg": "Bundesliga",
+"H": "Hamburgo",
+"A": "Schalke 04",
+"start": "2026-12-11T19:30:00+00:00",
+"fecha": "viernes 11 de diciembre de 2026, 20:30",
+"fx": "id1000003572513374",
+"tid": 35,
+"home": "Hamburger SV",
+"away": "Schalke 04",
+"v2": true
+},
+{
+"slug": "udinese-frosinone-2026-12-11",
+"lg": "Serie A",
+"H": "Udinese",
+"A": "Frosinone",
+"start": "2026-12-11T19:45:00+00:00",
+"fecha": "viernes 11 de diciembre de 2026, 20:45",
+"fx": "id1000002371945486",
+"tid": 23,
+"home": "Udinese",
+"away": "Frosinone",
+"v2": true
+},
+{
+"slug": "auxerre-toulouse-2026-12-11",
+"lg": "Ligue 1",
+"H": "Auxerre",
+"A": "Toulouse",
+"start": "2026-12-11T19:45:00+00:00",
+"fecha": "viernes 11 de diciembre de 2026, 20:45",
+"fx": "id1000003472036348",
+"tid": 34,
+"home": "Auxerre",
+"away": "Toulouse",
+"v2": true
+},
+{
 "slug": "elche-sevilla-2026-12-11",
 "lg": "LaLiga",
 "H": "Elche",
@@ -2451,6 +2506,19 @@
 "tid": 8,
 "home": "Elche",
 "away": "Sevilla",
+"v2": true
+},
+{
+"slug": "leganes-ceuta-2026-12-12",
+"lg": "LaLiga Hypermotion",
+"H": "Leganés",
+"A": "Ceuta",
+"start": "2026-12-12T13:00:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 14:00",
+"fx": "id1000005472477682",
+"tid": 54,
+"home": "Leganes",
+"away": "AD Ceuta",
 "v2": true
 },
 {
@@ -2480,6 +2548,84 @@
 "v2": true
 },
 {
+"slug": "stuttgart-union-berlin-2026-12-12",
+"lg": "Bundesliga",
+"H": "Stuttgart",
+"A": "Unión Berlín",
+"start": "2026-12-12T14:30:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 15:30",
+"fx": "id1000003572513366",
+"tid": 35,
+"home": "VfB Stuttgart",
+"away": "Union Berlin",
+"v2": true
+},
+{
+"slug": "paderborn-elversberg-2026-12-12",
+"lg": "Bundesliga",
+"H": "Paderborn",
+"A": "Elversberg",
+"start": "2026-12-12T14:30:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 15:30",
+"fx": "id1000003572513380",
+"tid": 35,
+"home": "SC Paderborn 07",
+"away": "Elversberg",
+"v2": true
+},
+{
+"slug": "fulham-brentford-2026-12-12",
+"lg": "Premier League",
+"H": "Fulham",
+"A": "Brentford",
+"start": "2026-12-12T15:00:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 16:00",
+"fx": "id1000001772221484",
+"tid": 17,
+"home": "Fulham",
+"away": "Brentford",
+"v2": true
+},
+{
+"slug": "ipswich-newcastle-2026-12-12",
+"lg": "Premier League",
+"H": "Ipswich",
+"A": "Newcastle",
+"start": "2026-12-12T15:00:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 16:00",
+"fx": "id1000001772221488",
+"tid": 17,
+"home": "Ipswich Town",
+"away": "Newcastle United",
+"v2": true
+},
+{
+"slug": "liverpool-leeds-2026-12-12",
+"lg": "Premier League",
+"H": "Liverpool",
+"A": "Leeds",
+"start": "2026-12-12T15:00:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 16:00",
+"fx": "id1000001772221490",
+"tid": 17,
+"home": "Liverpool",
+"away": "Leeds United",
+"v2": true
+},
+{
+"slug": "psg-paris-fc-2026-12-12",
+"lg": "Ligue 1",
+"H": "PSG",
+"A": "Paris FC",
+"start": "2026-12-12T16:15:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 17:15",
+"fx": "id1000003472036360",
+"tid": 34,
+"home": "PSG",
+"away": "Paris FC",
+"v2": true
+},
+{
 "slug": "malaga-barcelona-2026-12-12",
 "lg": "LaLiga",
 "H": "Málaga",
@@ -2490,6 +2636,19 @@
 "tid": 8,
 "home": "Málaga",
 "away": "Barcelona",
+"v2": true
+},
+{
+"slug": "manchester-city-chelsea-2026-12-12",
+"lg": "Premier League",
+"H": "Manchester City",
+"A": "Chelsea",
+"start": "2026-12-12T17:30:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 18:30",
+"fx": "id1000001772221492",
+"tid": 17,
+"home": "Manchester City",
+"away": "Chelsea",
 "v2": true
 },
 {
@@ -2506,6 +2665,19 @@
 "v2": true
 },
 {
+"slug": "le-havre-le-mans-2026-12-12",
+"lg": "Ligue 1",
+"H": "Le Havre",
+"A": "Le Mans",
+"start": "2026-12-12T19:45:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 20:45",
+"fx": "id1000003472036352",
+"tid": 34,
+"home": "Le Havre AC",
+"away": "Le Mans",
+"v2": true
+},
+{
 "slug": "real-betis-racing-de-santander-2026-12-12",
 "lg": "LaLiga",
 "H": "Real Betis",
@@ -2516,6 +2688,58 @@
 "tid": 8,
 "home": "Real Betis Seville",
 "away": "Racing Santander",
+"v2": true
+},
+{
+"slug": "las-palmas-celta-fortuna-2026-12-12",
+"lg": "LaLiga Hypermotion",
+"H": "Las Palmas",
+"A": "Celta Fortuna",
+"start": "2026-12-12T20:00:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 21:00",
+"fx": "id1000005472477684",
+"tid": 54,
+"home": "Las Palmas",
+"away": "Celta Fortuna",
+"v2": true
+},
+{
+"slug": "brighton-everton-2026-12-13",
+"lg": "Premier League",
+"H": "Brighton",
+"A": "Everton",
+"start": "2026-12-13T14:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 15:00",
+"fx": "id1000001772221478",
+"tid": 17,
+"home": "Brighton & Hove Albion",
+"away": "Everton",
+"v2": true
+},
+{
+"slug": "sunderland-nottingham-forest-2026-12-13",
+"lg": "Premier League",
+"H": "Sunderland",
+"A": "Nottingham Forest",
+"start": "2026-12-13T14:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 15:00",
+"fx": "id1000001772221494",
+"tid": 17,
+"home": "Sunderland",
+"away": "Nottingham Forest",
+"v2": true
+},
+{
+"slug": "granada-girona-2026-12-13",
+"lg": "LaLiga Hypermotion",
+"H": "Granada",
+"A": "Girona",
+"start": "2026-12-13T15:15:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 16:15",
+"fx": "id1000005472477680",
+"tid": 54,
+"home": "Granada",
+"away": "Girona",
 "v2": true
 },
 {
@@ -2571,6 +2795,19 @@
 "v2": true
 },
 {
+"slug": "mallorca-burgos-2026-12-13",
+"lg": "LaLiga Hypermotion",
+"H": "Mallorca",
+"A": "Burgos",
+"start": "2026-12-13T17:30:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 18:30",
+"fx": "id1000005472477686",
+"tid": 54,
+"home": "Mallorca",
+"away": "Burgos",
+"v2": true
+},
+{
 "slug": "olympique-de-lyon-olympique-de-marsella-2026-12-13",
 "lg": "Ligue 1",
 "H": "Olympique de Lyon",
@@ -2594,6 +2831,19 @@
 "tid": 8,
 "home": "Real Madrid",
 "away": "Osasuna",
+"v2": true
+},
+{
+"slug": "real-valladolid-tenerife-cd-2026-12-13",
+"lg": "LaLiga Hypermotion",
+"H": "Real Valladolid",
+"A": "Tenerife CD",
+"start": "2026-12-13T20:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 21:00",
+"fx": "id1000005472477690",
+"tid": 54,
+"home": "Real Valladolid",
+"away": "Tenerife CD",
 "v2": true
 }
 ]
