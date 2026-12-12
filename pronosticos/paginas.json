@@ -2506,7 +2506,10 @@
 "tid": 8,
 "home": "Elche",
 "away": "Sevilla",
-"v2": true
+"v2": true,
+"marcador": "0-0",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "leganes-ceuta-2026-12-12",
@@ -2519,6 +2522,19 @@
 "tid": 54,
 "home": "Leganes",
 "away": "AD Ceuta",
+"v2": true
+},
+{
+"slug": "levante-alaves-2026-12-12",
+"lg": "LaLiga",
+"H": "Levante",
+"A": "Alavés",
+"start": "2026-12-12T13:00:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 14:00",
+"fx": "id1000000872478776",
+"tid": 8,
+"home": "Levante UD",
+"away": "Alavés",
 "v2": true
 },
 {
@@ -2574,6 +2590,19 @@
 "v2": true
 },
 {
+"slug": "borussia-dortmund-augsburg-2026-12-12",
+"lg": "Bundesliga",
+"H": "Borussia Dortmund",
+"A": "Augsburg",
+"start": "2026-12-12T14:30:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 15:30",
+"fx": "id1000003572513364",
+"tid": 35,
+"home": "Borussia Dortmund",
+"away": "Augsburg",
+"v2": true
+},
+{
 "slug": "fulham-brentford-2026-12-12",
 "lg": "Premier League",
 "H": "Fulham",
@@ -2613,6 +2642,32 @@
 "v2": true
 },
 {
+"slug": "villarreal-rayo-vallecano-2026-12-12",
+"lg": "LaLiga",
+"H": "Villarreal",
+"A": "Rayo Vallecano",
+"start": "2026-12-12T15:15:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 16:15",
+"fx": "id1000000872478784",
+"tid": 8,
+"home": "Villarreal",
+"away": "Rayo Vallecano",
+"v2": true
+},
+{
+"slug": "cadiz-sabadell-2026-12-12",
+"lg": "LaLiga Hypermotion",
+"H": "Cádiz",
+"A": "Sabadell",
+"start": "2026-12-12T15:15:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 16:15",
+"fx": "id1000005472477672",
+"tid": 54,
+"home": "Cádiz",
+"away": "Sabadell",
+"v2": true
+},
+{
 "slug": "psg-paris-fc-2026-12-12",
 "lg": "Ligue 1",
 "H": "PSG",
@@ -2623,6 +2678,19 @@
 "tid": 34,
 "home": "PSG",
 "away": "Paris FC",
+"v2": true
+},
+{
+"slug": "lecce-sassuolo-2026-12-12",
+"lg": "Serie A",
+"H": "Lecce",
+"A": "Sassuolo",
+"start": "2026-12-12T17:00:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 18:00",
+"fx": "id1000002371945480",
+"tid": 23,
+"home": "Lecce",
+"away": "Sassuolo",
 "v2": true
 },
 {
@@ -2652,6 +2720,32 @@
 "v2": true
 },
 {
+"slug": "real-oviedo-real-sociedad-b-2026-12-12",
+"lg": "LaLiga Hypermotion",
+"H": "Real Oviedo",
+"A": "Real Sociedad B",
+"start": "2026-12-12T17:30:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 18:30",
+"fx": "id1000005472477688",
+"tid": 54,
+"home": "Real Oviedo",
+"away": "Real Sociedad San Sebastian B",
+"v2": true
+},
+{
+"slug": "borussia-monchengladbach-eintracht-de-francfort-2026-12-12",
+"lg": "Bundesliga",
+"H": "Borussia Mönchengladbach",
+"A": "Eintracht de Fráncfort",
+"start": "2026-12-12T17:30:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 18:30",
+"fx": "id1000003572513372",
+"tid": 35,
+"home": "Borussia Monchengladbach",
+"away": "Eintracht Frankfurt",
+"v2": true
+},
+{
 "slug": "como-bologna-2026-12-12",
 "lg": "Serie A",
 "H": "Como",
@@ -2675,6 +2769,45 @@
 "tid": 34,
 "home": "Le Havre AC",
 "away": "Le Mans",
+"v2": true
+},
+{
+"slug": "angers-estrasburgo-2026-12-12",
+"lg": "Ligue 1",
+"H": "Angers",
+"A": "Estrasburgo",
+"start": "2026-12-12T19:45:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 20:45",
+"fx": "id1000003472036346",
+"tid": 34,
+"home": "Angers SCO",
+"away": "Strasbourg Alsace",
+"v2": true
+},
+{
+"slug": "brest-troyes-2026-12-12",
+"lg": "Ligue 1",
+"H": "Brest",
+"A": "Troyes",
+"start": "2026-12-12T19:45:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 20:45",
+"fx": "id1000003472036350",
+"tid": 34,
+"home": "Stade Brest 29",
+"away": "ESTAC Troyes",
+"v2": true
+},
+{
+"slug": "niza-lens-2026-12-12",
+"lg": "Ligue 1",
+"H": "Niza",
+"A": "Lens",
+"start": "2026-12-12T19:45:00+00:00",
+"fecha": "sábado 12 de diciembre de 2026, 20:45",
+"fx": "id1000003472036358",
+"tid": 34,
+"home": "Nice",
+"away": "Racing Club De Lens",
 "v2": true
 },
 {
