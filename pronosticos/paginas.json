@@ -2743,7 +2743,10 @@
 "tid": 35,
 "home": "Borussia Monchengladbach",
 "away": "Eintracht Frankfurt",
-"v2": true
+"v2": true,
+"marcador": "2-2",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "como-bologna-2026-12-12",
@@ -2837,6 +2840,32 @@
 "v2": true
 },
 {
+"slug": "atletico-de-madrid-valencia-2026-12-13",
+"lg": "LaLiga",
+"H": "Atlético de Madrid",
+"A": "Valencia",
+"start": "2026-12-13T13:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 14:00",
+"fx": "id1000000872478766",
+"tid": 8,
+"home": "Atlético de Madrid",
+"away": "Valencia",
+"v2": true
+},
+{
+"slug": "eibar-sporting-de-gijon-2026-12-13",
+"lg": "LaLiga Hypermotion",
+"H": "Eibar",
+"A": "Sporting de Gijón",
+"start": "2026-12-13T13:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 14:00",
+"fx": "id1000005472477676",
+"tid": 54,
+"home": "Eibar",
+"away": "Sporting Gijon",
+"v2": true
+},
+{
 "slug": "brighton-everton-2026-12-13",
 "lg": "Premier League",
 "H": "Brighton",
@@ -2863,6 +2892,58 @@
 "v2": true
 },
 {
+"slug": "arsenal-bournemouth-2026-12-13",
+"lg": "Premier League",
+"H": "Arsenal",
+"A": "Bournemouth",
+"start": "2026-12-13T14:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 15:00",
+"fx": "id1000001772221476",
+"tid": 17,
+"home": "Arsenal",
+"away": "Bournemouth",
+"v2": true
+},
+{
+"slug": "lorient-lille-2026-12-13",
+"lg": "Ligue 1",
+"H": "Lorient",
+"A": "Lille",
+"start": "2026-12-13T14:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 15:00",
+"fx": "id1000003472036354",
+"tid": 34,
+"home": "Lorient",
+"away": "Lille OSC",
+"v2": true
+},
+{
+"slug": "inter-torino-2026-12-13",
+"lg": "Serie A",
+"H": "Inter",
+"A": "Torino",
+"start": "2026-12-13T14:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 15:00",
+"fx": "id1000002371945472",
+"tid": 23,
+"home": "Inter",
+"away": "Torino",
+"v2": true
+},
+{
+"slug": "mainz-friburgo-2026-12-13",
+"lg": "Bundesliga",
+"H": "Mainz",
+"A": "Friburgo",
+"start": "2026-12-13T14:30:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 15:30",
+"fx": "id1000003572513370",
+"tid": 35,
+"home": "FSV Mainz",
+"away": "SC Freiburg",
+"v2": true
+},
+{
 "slug": "granada-girona-2026-12-13",
 "lg": "LaLiga Hypermotion",
 "H": "Granada",
@@ -2873,6 +2954,19 @@
 "tid": 54,
 "home": "Granada",
 "away": "Girona",
+"v2": true
+},
+{
+"slug": "deportivo-athletic-club-2026-12-13",
+"lg": "LaLiga",
+"H": "Deportivo",
+"A": "Athletic Club",
+"start": "2026-12-13T15:15:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 16:15",
+"fx": "id1000000872478770",
+"tid": 8,
+"home": "Deportivo",
+"away": "Athletic Club",
 "v2": true
 },
 {
@@ -2941,6 +3035,45 @@
 "v2": true
 },
 {
+"slug": "cordoba-castellon-2026-12-13",
+"lg": "LaLiga Hypermotion",
+"H": "Córdoba",
+"A": "Castellón",
+"start": "2026-12-13T17:30:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 18:30",
+"fx": "id1000005472477674",
+"tid": 54,
+"home": "Cordoba",
+"away": "Castellon",
+"v2": true
+},
+{
+"slug": "werder-bremen-bayer-leverkusen-2026-12-13",
+"lg": "Bundesliga",
+"H": "Werder Bremen",
+"A": "Bayer Leverkusen",
+"start": "2026-12-13T18:30:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 19:30",
+"fx": "id1000003572513378",
+"tid": 35,
+"home": "Werder Bremen",
+"away": "Bayer Leverkusen",
+"v2": true
+},
+{
+"slug": "crystal-palace-manchester-united-2026-12-13",
+"lg": "Premier League",
+"H": "Crystal Palace",
+"A": "Manchester United",
+"start": "2026-12-13T19:00:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 20:00",
+"fx": "id1000001772221482",
+"tid": 17,
+"home": "Crystal Palace",
+"away": "Manchester United",
+"v2": true
+},
+{
 "slug": "olympique-de-lyon-olympique-de-marsella-2026-12-13",
 "lg": "Ligue 1",
 "H": "Olympique de Lyon",
@@ -2951,6 +3084,19 @@
 "tid": 34,
 "home": "Olympique Lyon",
 "away": "Olympique Marseille",
+"v2": true
+},
+{
+"slug": "napoli-milan-2026-12-13",
+"lg": "Serie A",
+"H": "Napoli",
+"A": "Milan",
+"start": "2026-12-13T19:45:00+00:00",
+"fecha": "domingo 13 de diciembre de 2026, 20:45",
+"fx": "id1000002371945482",
+"tid": 23,
+"home": "Napoli",
+"away": "Milan",
 "v2": true
 },
 {
