@@ -925,13 +925,14 @@
   "seleccion": "Nottingham Forest 0 (hándicap asiático) @1,61 + Gana Real Sociedad @1,60",
   "casa": "1xBet",
   "cuota": 2.58,
+  "cuota_liquidada": 1.6,
   "cuota_min": null,
   "justa": 2.49,
   "valor": 3.5,
   "stake": 0.5,
   "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "resultado": "ganada",
+  "marcador": "2-2 / 2-0",
   "inicio": "2026-12-13T14:00:00Z",
   "legs": [
    {
@@ -942,7 +943,8 @@
     "seleccion": "Nottingham Forest 0 (hándicap asiático)",
     "cuota": 1.61,
     "inicio": "2026-12-13T14:00:00.000Z",
-    "resultado": "pendiente"
+    "resultado": "nula",
+    "marcador": "2-2"
    },
    {
     "fx": "id1000000872478782",
@@ -952,7 +954,8 @@
     "seleccion": "Gana Real Sociedad",
     "cuota": 1.6,
     "inicio": "2026-12-13T17:30:00.000Z",
-    "resultado": "pendiente"
+    "resultado": "ganada",
+    "marcador": "2-0"
    }
   ],
   "argumento": [

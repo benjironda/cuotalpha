@@ -85,7 +85,7 @@
 document.getElementById('y').textContent=new Date().getFullYear();
 fetch('data/picks.json',{cache:'no-store'}).then(r=>r.json()).then(p=>{
   const d=p.filter(x=>x.resultado&&x.resultado!=='pendiente');if(d.length<10)return;
-  const PL={ganada:x=>x.stake*(x.cuota-1),'medio ganada':x=>x.stake*(x.cuota-1)/2,nula:()=>0,'medio perdida':x=>-x.stake/2,perdida:x=>-x.stake};
+  const PL={ganada:x=>x.stake*((x.cuota_liquidada||x.cuota)-1),'medio ganada':x=>x.stake*((x.cuota_liquidada||x.cuota)-1)/2,nula:()=>0,'medio perdida':x=>-x.stake/2,perdida:x=>-x.stake};
   const u=d.reduce((a,x)=>a+(PL[x.resultado]||(()=>0))(x),0);
   const c=d.filter(x=>x.cierre).map(x=>x.cuota/x.cierre-1);
   const f=(v,dd=1)=>v.toLocaleString('es-ES',{minimumFractionDigits:dd,maximumFractionDigits:dd});
