@@ -3124,5 +3124,70 @@
 "home": "Real Valladolid",
 "away": "Tenerife CD",
 "v2": true
+},
+{
+"slug": "atalanta-genoa-2026-12-14",
+"lg": "Serie A",
+"H": "Atalanta",
+"A": "Genoa",
+"start": "2026-12-14T17:30:00+00:00",
+"fecha": "lunes 14 de diciembre de 2026, 18:30",
+"fx": "id1000002371945466",
+"tid": 23,
+"home": "Atalanta",
+"away": "Genoa",
+"v2": true
+},
+{
+"slug": "eldense-andorra-2026-12-14",
+"lg": "LaLiga Hypermotion",
+"H": "Eldense",
+"A": "Andorra",
+"start": "2026-12-14T19:30:00+00:00",
+"fecha": "lunes 14 de diciembre de 2026, 20:30",
+"fx": "id1000005472477678",
+"tid": 54,
+"home": "Club Deportivo Eldense",
+"away": "Andorra",
+"v2": true
+},
+{
+"slug": "juventus-monza-2026-12-14",
+"lg": "Serie A",
+"H": "Juventus",
+"A": "Monza",
+"start": "2026-12-14T19:45:00+00:00",
+"fecha": "lunes 14 de diciembre de 2026, 20:45",
+"fx": "id1000002371945476",
+"tid": 23,
+"home": "Juventus",
+"away": "Monza",
+"v2": true
+},
+{
+"slug": "espanyol-celta-de-vigo-2026-12-14",
+"lg": "LaLiga",
+"H": "Espanyol",
+"A": "Celta de Vigo",
+"start": "2026-12-14T20:00:00+00:00",
+"fecha": "lunes 14 de diciembre de 2026, 21:00",
+"fx": "id1000000872478774",
+"tid": 8,
+"home": "Espanyol Barcelona",
+"away": "Celta de Vigo",
+"v2": true
+},
+{
+"slug": "hull-city-tottenham-2026-12-14",
+"lg": "Premier League",
+"H": "Hull City",
+"A": "Tottenham",
+"start": "2026-12-14T20:00:00+00:00",
+"fecha": "lunes 14 de diciembre de 2026, 21:00",
+"fx": "id1000001775807060",
+"tid": 17,
+"home": "Hull City",
+"away": "Tottenham Hotspur",
+"v2": true
 }
 ]
