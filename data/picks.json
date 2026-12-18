@@ -963,5 +963,62 @@
    "El Sunderland ha marcado 2 goles en sus 6 partidos de liga en casa y no tendrá a Daniel Ballard (lesionado) ni a Thomas Meunier (sancionado).",
    "El Nottingham Forest no ha perdido ninguno de sus 3 últimos partidos de liga (3-2 al Chelsea y empates con Hull y Brighton). Con hándicap 0, si empata se devuelve esa pata."
   ]
+ },
+ {
+  "n": 32,
+  "publicado": "2026-12-18T08:58:26Z",
+  "telegram": "https://t.me/CuotAlpha/201",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "League Two",
+  "partido": "Gillingham – Cheltenham Town",
+  "seleccion": "Más de 9,5 córners",
+  "casa": "1xBet",
+  "cuota": 2.14,
+  "cuota_min": 2.05,
+  "justa": 2.01,
+  "valor": 6.6,
+  "stake": 0.5,
+  "modelo": "corners",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-19T15:00:00Z",
+  "fx": "id1000002572342484",
+  "mid": "10803",
+  "oid": "10803",
+  "argumento": [
+   "Gillingham en casa: 6 de sus 9 partidos de liga han tenido 10 córners o más.",
+   "Cheltenham fuera: también 6 de 9 con 10 o más, a una media de 10 córners por partido."
+  ]
+ },
+ {
+  "n": 33,
+  "publicado": "2026-12-18T08:58:30Z",
+  "telegram": "https://t.me/CuotAlpha/202",
+  "categoria": "Valor",
+  "destacado": false,
+  "liga": "2. Bundesliga",
+  "partido": "1 FC Nuremberg – VfL 1899 Osnabruck",
+  "seleccion": "Más de 11,5 córners",
+  "casa": "bet365",
+  "cuota": 2.62,
+  "cuota_min": 2.52,
+  "justa": 2.46,
+  "valor": 6.5,
+  "stake": 0.5,
+  "modelo": "corners",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-18T17:30:00Z",
+  "fx": "id1000004472514060",
+  "mid": "10811",
+  "oid": "10811",
+  "argumento": [
+   "El Núremberg saca 6,2 córners por partido esta temporada y el Osnabrück concede más de 6 por partido.",
+   "En casa, el Núremberg ha pasado de 11,5 córners en 4 de sus últimos 5 partidos de liga.",
+   "El Osnabrück viene de 13 y 14 córners en sus dos últimas salidas."
+  ]
  }
 ]
