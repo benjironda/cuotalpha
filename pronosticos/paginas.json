@@ -3217,6 +3217,32 @@
 "v2": true
 },
 {
+"slug": "lecce-inter-2026-12-18",
+"lg": "Serie A",
+"H": "Lecce",
+"A": "Inter",
+"start": "2026-12-18T19:45:00+00:00",
+"fecha": "viernes 18 de diciembre de 2026, 20:45",
+"fx": "id1000002371945496",
+"tid": 23,
+"home": "Lecce",
+"away": "Inter",
+"v2": true
+},
+{
+"slug": "brentford-newcastle-2026-12-19",
+"lg": "Premier League",
+"H": "Brentford",
+"A": "Newcastle",
+"start": "2026-12-19T12:30:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 13:30",
+"fx": "id1000001772221500",
+"tid": 17,
+"home": "Brentford",
+"away": "Newcastle United",
+"v2": true
+},
+{
 "slug": "sevilla-racing-de-santander-2026-12-19",
 "lg": "LaLiga",
 "H": "Sevilla",
@@ -3266,6 +3292,19 @@
 "tid": 35,
 "home": "Elversberg",
 "away": "Hamburger SV",
+"v2": true
+},
+{
+"slug": "augsburg-paderborn-2026-12-19",
+"lg": "Bundesliga",
+"H": "Augsburg",
+"A": "Paderborn",
+"start": "2026-12-19T14:30:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 15:30",
+"fx": "id1000003572513390",
+"tid": 35,
+"home": "Augsburg",
+"away": "SC Paderborn 07",
 "v2": true
 },
 {
@@ -3321,6 +3360,32 @@
 "v2": true
 },
 {
+"slug": "valencia-espanyol-2026-12-19",
+"lg": "LaLiga",
+"H": "Valencia",
+"A": "Espanyol",
+"start": "2026-12-19T15:15:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 16:15",
+"fx": "id1000000872478804",
+"tid": 8,
+"home": "Valencia",
+"away": "Espanyol Barcelona",
+"v2": true
+},
+{
+"slug": "milan-como-2026-12-19",
+"lg": "Serie A",
+"H": "Milan",
+"A": "Como",
+"start": "2026-12-19T17:00:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 18:00",
+"fx": "id1000002371945498",
+"tid": 23,
+"home": "Milan",
+"away": "Como",
+"v2": true
+},
+{
 "slug": "burgos-girona-2026-12-19",
 "lg": "LaLiga Hypermotion",
 "H": "Burgos",
@@ -3344,6 +3409,32 @@
 "tid": 54,
 "home": "Real Sociedad San Sebastian B",
 "away": "Cordoba",
+"v2": true
+},
+{
+"slug": "rb-leipzig-borussia-dortmund-2026-12-19",
+"lg": "Bundesliga",
+"H": "RB Leipzig",
+"A": "Borussia Dortmund",
+"start": "2026-12-19T17:30:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 18:30",
+"fx": "id1000003572513384",
+"tid": 35,
+"home": "RB Leipzig",
+"away": "Borussia Dortmund",
+"v2": true
+},
+{
+"slug": "liverpool-tottenham-2026-12-19",
+"lg": "Premier League",
+"H": "Liverpool",
+"A": "Tottenham",
+"start": "2026-12-19T17:30:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 18:30",
+"fx": "id1000001772221508",
+"tid": 17,
+"home": "Liverpool",
+"away": "Tottenham Hotspur",
 "v2": true
 },
 {
@@ -3412,6 +3503,32 @@
 "v2": true
 },
 {
+"slug": "nottingham-forest-everton-2026-12-20",
+"lg": "Premier League",
+"H": "Nottingham Forest",
+"A": "Everton",
+"start": "2026-12-20T14:00:00+00:00",
+"fecha": "domingo 20 de diciembre de 2026, 15:00",
+"fx": "id1000001772221512",
+"tid": 17,
+"home": "Nottingham Forest",
+"away": "Everton",
+"v2": true
+},
+{
+"slug": "torino-cagliari-2026-12-20",
+"lg": "Serie A",
+"H": "Torino",
+"A": "Cagliari",
+"start": "2026-12-20T14:00:00+00:00",
+"fecha": "domingo 20 de diciembre de 2026, 15:00",
+"fx": "id1000002371945504",
+"tid": 23,
+"home": "Torino",
+"away": "Cagliari",
+"v2": true
+},
+{
 "slug": "tenerife-cd-real-oviedo-2026-12-20",
 "lg": "LaLiga Hypermotion",
 "H": "Tenerife CD",
@@ -3461,6 +3578,32 @@
 "tid": 23,
 "home": "Atalanta",
 "away": "Napoli",
+"v2": true
+},
+{
+"slug": "castellon-granada-2026-12-20",
+"lg": "LaLiga Hypermotion",
+"H": "Castellón",
+"A": "Granada",
+"start": "2026-12-20T20:00:00+00:00",
+"fecha": "domingo 20 de diciembre de 2026, 21:00",
+"fx": "id1000005472477700",
+"tid": 54,
+"home": "Castellon",
+"away": "Granada",
+"v2": true
+},
+{
+"slug": "deportivo-real-madrid-2026-12-20",
+"lg": "LaLiga",
+"H": "Deportivo",
+"A": "Real Madrid",
+"start": "2026-12-20T20:00:00+00:00",
+"fecha": "domingo 20 de diciembre de 2026, 21:00",
+"fx": "id1000000872478792",
+"tid": 8,
+"home": "Deportivo",
+"away": "Real Madrid",
 "v2": true
 }
 ]
