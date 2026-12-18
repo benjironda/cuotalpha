@@ -1008,9 +1008,9 @@
   "valor": 6.5,
   "stake": 0.5,
   "modelo": "corners",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.25,
+  "resultado": "perdida",
+  "marcador": "2-2",
   "inicio": "2026-12-18T17:30:00Z",
   "fx": "id1000004472514060",
   "mid": "10811",
@@ -1019,6 +1019,7 @@
    "El Núremberg saca 6,2 córners por partido esta temporada y el Osnabrück concede más de 6 por partido.",
    "En casa, el Núremberg ha pasado de 11,5 córners en 4 de sus últimos 5 partidos de liga.",
    "El Osnabrück viene de 13 y 14 córners en sus dos últimas salidas."
-  ]
+  ],
+  "clv": 16.6
  }
 ]
