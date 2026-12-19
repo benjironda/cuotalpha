@@ -3269,6 +3269,19 @@
 "v2": true
 },
 {
+"slug": "sassuolo-parma-2026-12-19",
+"lg": "Serie A",
+"H": "Sassuolo",
+"A": "Parma",
+"start": "2026-12-19T14:00:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 15:00",
+"fx": "id1000002371945502",
+"tid": 23,
+"home": "Sassuolo",
+"away": "Parma",
+"v2": true
+},
+{
 "slug": "mainz-colonia-2026-12-19",
 "lg": "Bundesliga",
 "H": "Mainz",
@@ -3305,6 +3318,19 @@
 "tid": 35,
 "home": "Augsburg",
 "away": "SC Paderborn 07",
+"v2": true
+},
+{
+"slug": "bayer-leverkusen-eintracht-de-francfort-2026-12-19",
+"lg": "Bundesliga",
+"H": "Bayer Leverkusen",
+"A": "Eintracht de Fráncfort",
+"start": "2026-12-19T14:30:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 15:30",
+"fx": "id1000003572513386",
+"tid": 35,
+"home": "Bayer Leverkusen",
+"away": "Eintracht Frankfurt",
 "v2": true
 },
 {
@@ -3435,6 +3461,32 @@
 "tid": 17,
 "home": "Liverpool",
 "away": "Tottenham Hotspur",
+"v2": true
+},
+{
+"slug": "osasuna-villarreal-2026-12-19",
+"lg": "LaLiga",
+"H": "Osasuna",
+"A": "Villarreal",
+"start": "2026-12-19T17:30:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 18:30",
+"fx": "id1000000872478798",
+"tid": 8,
+"home": "Osasuna",
+"away": "Villarreal",
+"v2": true
+},
+{
+"slug": "roma-juventus-2026-12-19",
+"lg": "Serie A",
+"H": "Roma",
+"A": "Juventus",
+"start": "2026-12-19T19:45:00+00:00",
+"fecha": "sábado 19 de diciembre de 2026, 20:45",
+"fx": "id1000002371945500",
+"tid": 23,
+"home": "Roma",
+"away": "Juventus",
 "v2": true
 },
 {
