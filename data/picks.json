@@ -1021,5 +1021,34 @@
    "El Osnabrück viene de 13 y 14 córners en sus dos últimas salidas."
   ],
   "clv": 16.6
+ },
+ {
+  "n": 34,
+  "publicado": "2026-12-19T11:02:04Z",
+  "telegram": "https://t.me/CuotAlpha/210",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "LaLiga",
+  "partido": "Osasuna – Villarreal",
+  "seleccion": "Gana Villarreal",
+  "casa": "1xBet",
+  "cuota": 2.26,
+  "cuota_min": 2.25,
+  "justa": 2.2,
+  "valor": 2.8,
+  "stake": 0.5,
+  "modelo": "acuerdo",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-19T17:30:00Z",
+  "fx": "id1000000872478798",
+  "mid": "101",
+  "oid": "103",
+  "argumento": [
+   "Villarreal llega con 3 victorias seguidas en liga (2-1 en Vigo, 3-1 a la Real Sociedad y 2-0 al Rayo) y es 8.º con 24 puntos. Osasuna es 12.º con 19 y viene de perder 5-0 en el Bernabéu.",
+   "Osasuna tiene la tercera peor diferencia de goles de LaLiga (16 a favor y 29 en contra). En El Sadar compite mejor (4 victorias, 3 empates y 1 derrota), pero esas 4 victorias fueron ante Getafe, Racing, Málaga y Elche.",
+   "Bajas: Villarreal sigue sin Diatta ni Saliba (lesionados), como en sus 3 victorias seguidas, y Buchanan también está lesionado. En Osasuna, solo el portero Aitor Fernández."
+  ]
  }
 ]
