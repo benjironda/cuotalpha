@@ -1052,5 +1052,33 @@
    "Bajas: Villarreal sigue sin Diatta ni Saliba (lesionados), como en sus 3 victorias seguidas, y Buchanan también está lesionado. En Osasuna, solo el portero Aitor Fernández."
   ],
   "clv": 4.9
+ },
+ {
+  "n": 35,
+  "publicado": "2026-12-20T11:04:06Z",
+  "telegram": "https://t.me/CuotAlpha/216",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "LaLiga 2",
+  "partido": "Sporting Gijón – Leganés",
+  "seleccion": "Gana Sporting Gijón",
+  "casa": "Paf",
+  "cuota": 2.02,
+  "cuota_min": 2.02,
+  "justa": 1.97,
+  "valor": 2.3,
+  "stake": 0.5,
+  "modelo": "acuerdo",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-20T17:30:00Z",
+  "fx": "id1000005472477710",
+  "mid": "101",
+  "oid": "101",
+  "argumento": [
+   "El Leganés es 17.º con 20 puntos y 30 goles en contra. Lejos de Butarque solo ha ganado 2 de sus 9 partidos (2 empates y 5 derrotas), con 17 goles encajados.",
+   "Bajas del Leganés: Morata, lesionado (4 goles y 11 titularidades en liga), Atienza, sancionado, y Rubén Peña, lesionado. Lo confirmó su entrenador, Luis Carrión, en la rueda de prensa previa."
+  ]
  }
 ]
