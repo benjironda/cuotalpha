@@ -1069,9 +1069,9 @@
   "valor": 2.3,
   "stake": 0.5,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 1.95,
+  "resultado": "ganada",
+  "marcador": "3-0",
   "inicio": "2026-12-20T17:30:00Z",
   "fx": "id1000005472477710",
   "mid": "101",
@@ -1079,6 +1079,7 @@
   "argumento": [
    "El Leganés es 17.º con 20 puntos y 30 goles en contra. Lejos de Butarque solo ha ganado 2 de sus 9 partidos (2 empates y 5 derrotas), con 17 goles encajados.",
    "Bajas del Leganés: Morata, lesionado (4 goles y 11 titularidades en liga), Atienza, sancionado, y Rubén Peña, lesionado. Lo confirmó su entrenador, Luis Carrión, en la rueda de prensa previa."
-  ]
+  ],
+  "clv": 3.5
  }
 ]
