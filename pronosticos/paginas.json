@@ -3737,7 +3737,10 @@
 "tid": 54,
 "home": "Sporting Gijon",
 "away": "Leganes",
-"v2": true
+"v2": true,
+"marcador": "3-0",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "alaves-elche-2026-12-20",
@@ -3802,6 +3805,45 @@
 "tid": 8,
 "home": "Deportivo",
 "away": "Real Madrid",
+"v2": true
+},
+{
+"slug": "celta-fortuna-eldense-2026-12-21",
+"lg": "LaLiga Hypermotion",
+"H": "Celta Fortuna",
+"A": "Eldense",
+"start": "2026-12-21T19:30:00+00:00",
+"fecha": "lunes 21 de diciembre de 2026, 20:30",
+"fx": "id1000005472477702",
+"tid": 54,
+"home": "Celta Fortuna",
+"away": "Club Deportivo Eldense",
+"v2": true
+},
+{
+"slug": "athletic-club-real-betis-2026-12-21",
+"lg": "LaLiga",
+"H": "Athletic Club",
+"A": "Real Betis",
+"start": "2026-12-21T20:00:00+00:00",
+"fecha": "lunes 21 de diciembre de 2026, 21:00",
+"fx": "id1000000872478788",
+"tid": 8,
+"home": "Athletic Club",
+"away": "Real Betis Seville",
+"v2": true
+},
+{
+"slug": "chelsea-aston-villa-2026-12-21",
+"lg": "Premier League",
+"H": "Chelsea",
+"A": "Aston Villa",
+"start": "2026-12-21T20:00:00+00:00",
+"fecha": "lunes 21 de diciembre de 2026, 21:00",
+"fx": "id1000001772221504",
+"tid": 17,
+"home": "Chelsea",
+"away": "Aston Villa",
 "v2": true
 }
 ]
