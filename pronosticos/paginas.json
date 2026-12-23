@@ -3845,5 +3845,83 @@
 "home": "Chelsea",
 "away": "Aston Villa",
 "v2": true
+},
+{
+"slug": "fulham-brighton-2026-12-26",
+"lg": "Premier League",
+"H": "Fulham",
+"A": "Brighton",
+"start": "2026-12-26T15:00:00+00:00",
+"fecha": "sábado 26 de diciembre de 2026, 16:00",
+"fx": "id1000001772221524",
+"tid": 17,
+"home": "Fulham",
+"away": "Brighton & Hove Albion",
+"v2": true
+},
+{
+"slug": "tottenham-bournemouth-2026-12-26",
+"lg": "Premier League",
+"H": "Tottenham",
+"A": "Bournemouth",
+"start": "2026-12-26T15:00:00+00:00",
+"fecha": "sábado 26 de diciembre de 2026, 16:00",
+"fx": "id1000001772221534",
+"tid": 17,
+"home": "Tottenham Hotspur",
+"away": "Bournemouth",
+"v2": true
+},
+{
+"slug": "hull-city-liverpool-2026-12-26",
+"lg": "Premier League",
+"H": "Hull City",
+"A": "Liverpool",
+"start": "2026-12-26T17:30:00+00:00",
+"fecha": "sábado 26 de diciembre de 2026, 18:30",
+"fx": "id1000001772221526",
+"tid": 17,
+"home": "Hull City",
+"away": "Liverpool",
+"v2": true
+},
+{
+"slug": "newcastle-manchester-city-2026-12-26",
+"lg": "Premier League",
+"H": "Newcastle",
+"A": "Manchester City",
+"start": "2026-12-26T20:00:00+00:00",
+"fecha": "sábado 26 de diciembre de 2026, 21:00",
+"fx": "id1000001772221532",
+"tid": 17,
+"home": "Newcastle United",
+"away": "Manchester City",
+"v2": true
+},
+{
+"slug": "manchester-united-nottingham-forest-2026-12-27",
+"lg": "Premier League",
+"H": "Manchester United",
+"A": "Nottingham Forest",
+"start": "2026-12-27T16:30:00+00:00",
+"fecha": "domingo 27 de diciembre de 2026, 17:30",
+"fx": "id1000001772221530",
+"tid": 17,
+"home": "Manchester United",
+"away": "Nottingham Forest",
+"v2": true
+},
+{
+"slug": "crystal-palace-arsenal-2026-12-27",
+"lg": "Premier League",
+"H": "Crystal Palace",
+"A": "Arsenal",
+"start": "2026-12-27T19:00:00+00:00",
+"fecha": "domingo 27 de diciembre de 2026, 20:00",
+"fx": "id1000001772221520",
+"tid": 17,
+"home": "Crystal Palace",
+"away": "Arsenal",
+"v2": true
 }
 ]
