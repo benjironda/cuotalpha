@@ -1081,5 +1081,34 @@
    "Bajas del Leganés: Morata, lesionado (4 goles y 11 titularidades en liga), Atienza, sancionado, y Rubén Peña, lesionado. Lo confirmó su entrenador, Luis Carrión, en la rueda de prensa previa."
   ],
   "clv": 3.5
+ },
+ {
+  "n": 36,
+  "publicado": "2026-12-23T23:28:42Z",
+  "telegram": "https://t.me/CuotAlpha/222",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "Premier League",
+  "partido": "Aston Villa – Leeds United",
+  "seleccion": "Gana Aston Villa",
+  "casa": "1xBet",
+  "cuota": 2.31,
+  "cuota_min": 2.29,
+  "justa": 2.24,
+  "valor": 3.0,
+  "stake": 0.5,
+  "modelo": "acuerdo",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-26T12:30:00Z",
+  "fx": "id1000001772221516",
+  "mid": "101",
+  "oid": "101",
+  "argumento": [
+   "El Aston Villa lleva 12 jornadas sin perder en la Premier (6 victorias y 6 empates) y viene de ganar 0-6 en Coventry y 0-2 en el campo del Chelsea.",
+   "Bajas del Leeds: Ampadu, sancionado (titular en los 16 partidos de liga), y Aaronson, lesionado. Okafor (4 goles) es duda. En el Villa falta João Gomes, sancionado.",
+   "Nuestro estudio le da un 50 % de opciones de ganar, por encima del 45 % del mercado."
+  ]
  }
 ]
