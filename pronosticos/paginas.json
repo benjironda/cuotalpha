@@ -3847,6 +3847,19 @@
 "v2": true
 },
 {
+"slug": "aston-villa-leeds-2026-12-26",
+"lg": "Premier League",
+"H": "Aston Villa",
+"A": "Leeds",
+"start": "2026-12-26T12:30:00+00:00",
+"fecha": "sábado 26 de diciembre de 2026, 13:30",
+"fx": "id1000001772221516",
+"tid": 17,
+"home": "Aston Villa",
+"away": "Leeds United",
+"v2": true
+},
+{
 "slug": "fulham-brighton-2026-12-26",
 "lg": "Premier League",
 "H": "Fulham",
@@ -3873,6 +3886,32 @@
 "v2": true
 },
 {
+"slug": "everton-sunderland-2026-12-26",
+"lg": "Premier League",
+"H": "Everton",
+"A": "Sunderland",
+"start": "2026-12-26T15:00:00+00:00",
+"fecha": "sábado 26 de diciembre de 2026, 16:00",
+"fx": "id1000001772221522",
+"tid": 17,
+"home": "Everton",
+"away": "Sunderland",
+"v2": true
+},
+{
+"slug": "ipswich-brentford-2026-12-26",
+"lg": "Premier League",
+"H": "Ipswich",
+"A": "Brentford",
+"start": "2026-12-26T15:00:00+00:00",
+"fecha": "sábado 26 de diciembre de 2026, 16:00",
+"fx": "id1000001772221528",
+"tid": 17,
+"home": "Ipswich Town",
+"away": "Brentford",
+"v2": true
+},
+{
 "slug": "hull-city-liverpool-2026-12-26",
 "lg": "Premier League",
 "H": "Hull City",
@@ -3896,6 +3935,19 @@
 "tid": 17,
 "home": "Newcastle United",
 "away": "Manchester City",
+"v2": true
+},
+{
+"slug": "coventry-chelsea-2026-12-27",
+"lg": "Premier League",
+"H": "Coventry",
+"A": "Chelsea",
+"start": "2026-12-27T14:00:00+00:00",
+"fecha": "domingo 27 de diciembre de 2026, 15:00",
+"fx": "id1000001772221518",
+"tid": 17,
+"home": "Coventry City",
+"away": "Chelsea",
 "v2": true
 },
 {
