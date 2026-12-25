@@ -1110,5 +1110,82 @@
    "Bajas del Leeds: Ampadu, sancionado (titular en los 16 partidos de liga), y Aaronson, lesionado. Okafor (4 goles) es duda. En el Villa falta João Gomes, sancionado.",
    "Nuestro estudio le da un 50 % de opciones de ganar, por encima del 45 % del mercado."
   ]
+ },
+ {
+  "n": 37,
+  "publicado": "2026-12-25T08:55:43Z",
+  "telegram": "https://t.me/CuotAlpha/223",
+  "categoria": "Valor",
+  "destacado": false,
+  "liga": "League One",
+  "partido": "Bradford City – Stockport County",
+  "seleccion": "Menos de 9,5 córners",
+  "casa": "1xBet",
+  "cuota": 2.6,
+  "cuota_min": 2.3,
+  "justa": 2.25,
+  "valor": 15.5,
+  "stake": 0.5,
+  "modelo": "corners",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-26T15:00:00Z",
+  "fx": "id1000002472341502",
+  "mid": "10803",
+  "oid": "10804",
+  "argumento": [
+   "Los partidos del Stockport fuera de casa tienen pocos córners: 9,4 de media en sus 10 salidas de liga (la media de League One es 10,8), y en 5 de las 10 hubo 9 o menos.",
+   "Al Bradford le sacan pocos en su campo: menos de 4 córners por partido en sus 10 encuentros de liga.",
+   "Llegan con números bajos: 9 y 8 córners en los dos últimos partidos del Bradford, y 9 o menos en 3 de los 5 últimos del Stockport."
+  ]
+ },
+ {
+  "n": 38,
+  "publicado": "2026-12-25T08:55:46Z",
+  "telegram": "https://t.me/CuotAlpha/224",
+  "categoria": "Combinada",
+  "destacado": false,
+  "liga": "Premier League",
+  "partido": "Hull City – Liverpool + Crystal Palace – Arsenal",
+  "seleccion": "Hull City +1,5 (hándicap asiático) @1,64 + Gana Arsenal @1,48",
+  "casa": "1xBet",
+  "cuota": 2.43,
+  "cuota_min": null,
+  "justa": 2.37,
+  "valor": 2.4,
+  "stake": 0.5,
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-26T17:30:00Z",
+  "legs": [
+   {
+    "fx": "id1000001772221526",
+    "mid": "1084",
+    "oid": "1084",
+    "partido": "Hull City – Liverpool",
+    "seleccion": "Hull City +1,5 (hándicap asiático)",
+    "cuota": 1.64,
+    "inicio": "2026-12-26T17:30:00.000Z",
+    "resultado": "pendiente"
+   },
+   {
+    "fx": "id1000001772221520",
+    "mid": "101",
+    "oid": "103",
+    "partido": "Crystal Palace – Arsenal",
+    "seleccion": "Gana Arsenal",
+    "cuota": 1.48,
+    "inicio": "2026-12-27T19:00:00.000Z",
+    "resultado": "pendiente"
+   }
+  ],
+  "argumento": [
+   "El Hull no ha perdido en casa en liga (3 victorias y 5 empates) y ninguna de sus 4 derrotas de la temporada fue por 2 goles o más: con +1,5 solo se falla si el Liverpool gana por 2 o más.",
+   "Bajas: el Hull no tendrá a McBurnie, su máximo goleador (7 goles); en el Liverpool, Araújo está sancionado y Van Dijk es duda.",
+   "El Crystal Palace ha perdido 5 de sus 7 partidos de liga en casa y no tendrá a Mateta (5 goles) ni a Timber, lesionados.",
+   "El Arsenal solo ha perdido 1 de sus 16 partidos de liga (11 victorias y 4 empates)."
+  ]
  }
 ]
