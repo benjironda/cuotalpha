@@ -1098,9 +1098,9 @@
   "valor": 3.0,
   "stake": 0.5,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.24,
+  "resultado": "ganada",
+  "marcador": "2-0",
   "inicio": "2026-12-26T12:30:00Z",
   "fx": "id1000001772221516",
   "mid": "101",
@@ -1109,7 +1109,8 @@
    "El Aston Villa lleva 12 jornadas sin perder en la Premier (6 victorias y 6 empates) y viene de ganar 0-6 en Coventry y 0-2 en el campo del Chelsea.",
    "Bajas del Leeds: Ampadu, sancionado (titular en los 16 partidos de liga), y Aaronson, lesionado. Okafor (4 goles) es duda. En el Villa falta João Gomes, sancionado.",
    "Nuestro estudio le da un 50 % de opciones de ganar, por encima del 45 % del mercado."
-  ]
+  ],
+  "clv": 3.0
  },
  {
   "n": 37,
@@ -1127,9 +1128,9 @@
   "valor": 15.5,
   "stake": 0.5,
   "modelo": "corners",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.09,
+  "resultado": "ganada",
+  "marcador": "0-2",
   "inicio": "2026-12-26T15:00:00Z",
   "fx": "id1000002472341502",
   "mid": "10803",
@@ -1138,7 +1139,8 @@
    "Los partidos del Stockport fuera de casa tienen pocos córners: 9,4 de media en sus 10 salidas de liga (la media de League One es 10,8), y en 5 de las 10 hubo 9 o menos.",
    "Al Bradford le sacan pocos en su campo: menos de 4 córners por partido en sus 10 encuentros de liga.",
    "Llegan con números bajos: 9 y 8 córners en los dos últimos partidos del Bradford, y 9 o menos en 3 de los 5 últimos del Stockport."
-  ]
+  ],
+  "clv": 24.4
  },
  {
   "n": 38,
@@ -1168,7 +1170,8 @@
     "seleccion": "Hull City +1,5 (hándicap asiático)",
     "cuota": 1.64,
     "inicio": "2026-12-26T17:30:00.000Z",
-    "resultado": "pendiente"
+    "resultado": "ganada",
+    "marcador": "1-1"
    },
    {
     "fx": "id1000001772221520",
