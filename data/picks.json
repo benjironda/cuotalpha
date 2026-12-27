@@ -1158,8 +1158,8 @@
   "valor": 2.4,
   "stake": 0.5,
   "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "resultado": "perdida",
+  "marcador": "1-1 / 1-1",
   "inicio": "2026-12-26T17:30:00Z",
   "legs": [
    {
@@ -1181,7 +1181,8 @@
     "seleccion": "Gana Arsenal",
     "cuota": 1.48,
     "inicio": "2026-12-27T19:00:00.000Z",
-    "resultado": "pendiente"
+    "resultado": "perdida",
+    "marcador": "1-1"
    }
   ],
   "argumento": [
