@@ -3857,7 +3857,10 @@
 "tid": 17,
 "home": "Aston Villa",
 "away": "Leeds United",
-"v2": true
+"v2": true,
+"marcador": "2-0",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "fulham-brighton-2026-12-26",
