@@ -1208,9 +1208,9 @@
   "valor": 3.2,
   "stake": 1.0,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.22,
+  "resultado": "perdida",
+  "marcador": "1-1",
   "inicio": "2026-12-29T19:45:00Z",
   "fx": "id1000002472341542",
   "mid": "101",
@@ -1222,7 +1222,8 @@
   ],
   "valor_media": 1.0,
   "pago_anticipado": 1.84,
-  "valor_precio": -0.6
+  "valor_precio": -0.6,
+  "clv": -6.7
  },
  {
   "n": 40,
@@ -1307,9 +1308,9 @@
   "valor": 8.2,
   "stake": 1.0,
   "modelo": "tarjetas",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 1.7,
+  "resultado": "perdida",
+  "marcador": "1-1",
   "inicio": "2026-12-29T19:30:00Z",
   "fx": "id1000001772221554",
   "mid": "10932",
@@ -1318,6 +1319,7 @@
    "El Tottenham no ha pasado de 5 tarjetas en ninguno de sus 9 partidos de liga en casa (3,3 de media), y en 8 de los 9 hubo 4 o menos.",
    "El Brighton fuera de casa va por el mismo camino: 4 tarjetas o menos en 7 de sus 9 salidas de liga.",
    "Si hay 5 tarjetas justas, se devuelve la apuesta."
-  ]
+  ],
+  "clv": 13.0
  }
 ]
