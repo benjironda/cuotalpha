@@ -1241,9 +1241,9 @@
   "valor": 3.0,
   "stake": 0.5,
   "modelo": "contra",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.68,
+  "resultado": "perdida",
+  "marcador": "0-3",
   "inicio": "2026-12-29T20:15:00Z",
   "fx": "id1000001872340238",
   "mid": "101",
@@ -1258,7 +1258,8 @@
   ],
   "valor_media": 1.3,
   "pago_anticipado": 2.2,
-  "valor_precio": -2.6
+  "valor_precio": -2.6,
+  "clv": -4.6
  },
  {
   "n": 41,
