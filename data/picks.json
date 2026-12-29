@@ -1290,5 +1290,34 @@
   "valor_media": 4.5,
   "pago_anticipado": 2.8,
   "valor_precio": -2.7
+ },
+ {
+  "n": 42,
+  "publicado": "2026-12-29T17:20:03Z",
+  "telegram": "https://t.me/CuotAlpha/238",
+  "categoria": "Valor",
+  "destacado": true,
+  "liga": "Premier League",
+  "partido": "Tottenham Hotspur – Brighton & Hove Albion",
+  "seleccion": "Menos de 5 tarjetas (línea asiática)",
+  "casa": "bet365",
+  "cuota": 1.92,
+  "cuota_min": 1.81,
+  "justa": 1.77,
+  "valor": 8.2,
+  "stake": 1.0,
+  "modelo": "tarjetas",
+  "cierre": null,
+  "resultado": "pendiente",
+  "marcador": null,
+  "inicio": "2026-12-29T19:30:00Z",
+  "fx": "id1000001772221554",
+  "mid": "10932",
+  "oid": "10933",
+  "argumento": [
+   "El Tottenham no ha pasado de 5 tarjetas en ninguno de sus 9 partidos de liga en casa (3,3 de media), y en 8 de los 9 hubo 4 o menos.",
+   "El Brighton fuera de casa va por el mismo camino: 4 tarjetas o menos en 7 de sus 9 salidas de liga.",
+   "Si hay 5 tarjetas justas, se devuelve la apuesta."
+  ]
  }
 ]
