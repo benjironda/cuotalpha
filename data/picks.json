@@ -1277,9 +1277,9 @@
   "valor": 4.6,
   "stake": 1.0,
   "modelo": "acuerdo",
-  "cierre": null,
-  "resultado": "pendiente",
-  "marcador": null,
+  "cierre": 2.74,
+  "resultado": "ganada",
+  "marcador": "2-5",
   "inicio": "2026-12-30T20:15:00Z",
   "fx": "id1000001772221536",
   "mid": "101",
@@ -1291,7 +1291,12 @@
   ],
   "valor_media": 4.5,
   "pago_anticipado": 2.8,
-  "valor_precio": -2.7
+  "valor_precio": -2.7,
+  "clv": -5.0,
+  "cobro_anticipado": {
+   "marcador": "2-0",
+   "minuto": 26
+  }
  },
  {
   "n": 42,
