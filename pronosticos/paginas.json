@@ -4097,7 +4097,10 @@
 "tid": 17,
 "home": "Aston Villa",
 "away": "Liverpool",
-"v2": true
+"v2": true,
+"marcador": "2-5",
+"final": true,
+"pick_final": true
 },
 {
 "slug": "ipswich-chelsea-2026-12-30",
