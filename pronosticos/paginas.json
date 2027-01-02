@@ -4194,6 +4194,19 @@
 "v2": true
 },
 {
+"slug": "torino-venezia-2027-01-02",
+"lg": "Serie A",
+"H": "Torino",
+"A": "Venezia",
+"start": "2027-01-02T14:00:00+00:00",
+"fecha": "sábado 2 de enero de 2027, 15:00",
+"fx": "id1000002371945524",
+"tid": 23,
+"home": "Torino",
+"away": "Venezia",
+"v2": true
+},
+{
 "slug": "arsenal-ipswich-2027-01-02",
 "lg": "Premier League",
 "H": "Arsenal",
@@ -4269,6 +4282,32 @@
 "tid": 8,
 "home": "Levante UD",
 "away": "Valencia",
+"v2": true
+},
+{
+"slug": "girona-sabadell-2027-01-02",
+"lg": "LaLiga Hypermotion",
+"H": "Girona",
+"A": "Sabadell",
+"start": "2027-01-02T15:15:00+00:00",
+"fecha": "sábado 2 de enero de 2027, 16:15",
+"fx": "id1000005472477722",
+"tid": 54,
+"home": "Girona",
+"away": "Sabadell",
+"v2": true
+},
+{
+"slug": "brest-olympique-de-marsella-2027-01-02",
+"lg": "Ligue 1",
+"H": "Brest",
+"A": "Olympique de Marsella",
+"start": "2027-01-02T16:00:00+00:00",
+"fecha": "sábado 2 de enero de 2027, 17:00",
+"fx": "id1000003472036364",
+"tid": 34,
+"home": "Stade Brest 29",
+"away": "Olympique Marseille",
 "v2": true
 },
 {
@@ -4386,6 +4425,32 @@
 "tid": 34,
 "home": "ESTAC Troyes",
 "away": "Stade Rennais",
+"v2": true
+},
+{
+"slug": "lorient-auxerre-2027-01-02",
+"lg": "Ligue 1",
+"H": "Lorient",
+"A": "Auxerre",
+"start": "2027-01-02T20:00:00+00:00",
+"fecha": "sábado 2 de enero de 2027, 21:00",
+"fx": "id1000003472036372",
+"tid": 34,
+"home": "Lorient",
+"away": "Auxerre",
+"v2": true
+},
+{
+"slug": "monaco-niza-2027-01-02",
+"lg": "Ligue 1",
+"H": "Mónaco",
+"A": "Niza",
+"start": "2027-01-02T20:00:00+00:00",
+"fecha": "sábado 2 de enero de 2027, 21:00",
+"fx": "id1000003472036374",
+"tid": 34,
+"home": "Monaco",
+"away": "Nice",
 "v2": true
 },
 {
